@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">VolPower Gesture</string>
+    <string name="service_label">VolPower Volume Trigger</string>
+    <string name="service_description">Mendeteksi tombol Volume Atas 2x untuk mengaktifkan/mematikan gestur kamera pengganti tombol power.</string>
+    <string name="status_on">ON</string>
+    <string name="status_off">OFF</string>
+    <string name="hint_trigger">Tekan Volume Atas 2x untuk ON / OFF</string>
+</resources>

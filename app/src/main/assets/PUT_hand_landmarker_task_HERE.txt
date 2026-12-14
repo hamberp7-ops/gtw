@@ -1,0 +1,1 @@
+Taruh file hand_landmarker.task di folder ini jika build lokal (otomatis diunduh jika pakai GitHub Actions).
